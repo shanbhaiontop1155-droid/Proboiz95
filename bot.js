@@ -2,9 +2,9 @@ const mineflayer = require('mineflayer');
 const config = require('./config.json');
 
 const bot = mineflayer.createBot({
-  host: config.serverHost,
-  port: config.serverPort,
-  username: config.botUsername,
+  host: config.LapataSMPFanMade.aternos.me,
+  port: config.26048,
+  username: config.itslegenddddd,
   auth: 'offline',
   version: false,
   viewDistance: config.botChunk
