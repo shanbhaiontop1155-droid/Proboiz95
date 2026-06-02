@@ -47,9 +47,9 @@ npm install
 
 ```json
 {
-  "serverHost": "yourserver.aternos.me",
-  "serverPort": 25565,
-  "botUsername": "MyBotName",
+  "serverHost": "LapataSMPFanMade.aternos.me",
+  "serverPort": 63710,
+  "botUsername": "proboiz95",
   "botChunk": 4
 }
 ```
